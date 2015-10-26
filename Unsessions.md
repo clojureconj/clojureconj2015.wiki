@@ -16,3 +16,12 @@ Template:
 
 ---
 
+---
+<a name="anchor"/>
+## Intro to Om Next
+
+* **Hosted by:** @swannodette
+* **Description:** rationale and high level design overview of Om Next.
+* **Interest:** 
+
+---
