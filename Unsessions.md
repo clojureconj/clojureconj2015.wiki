@@ -16,7 +16,6 @@ Template:
 
 ---
 
----
 <a name="anchor"/>
 ## Intro to Om Next
 
