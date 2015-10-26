@@ -22,7 +22,7 @@ Template:
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj
+  * @bostonou @bhagany @chadj @_calebp
 
 ---
 
@@ -32,5 +32,6 @@ Template:
 * **Hosted by:** [@rkneufeld](http://twitter.com/rkneufeld)
 * **Description:** Learn how to analyze and design simulation tests for legacy systems.
 * **Interest:** 
+ * @_calebp
 
 ---
