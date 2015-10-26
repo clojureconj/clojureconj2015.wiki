@@ -22,7 +22,7 @@ Template:
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io
 
 ---
 
