@@ -22,7 +22,7 @@ Template:
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr
 
 ---
 
@@ -32,7 +32,7 @@ Template:
 * **Hosted by:** [@rkneufeld](http://twitter.com/rkneufeld)
 * **Description:** Learn how to analyze and design simulation tests for legacy systems.
 * **Interest:** 
- * @_calebp [@0x1b](http://twitter.com/0x1b)
+ * @_calebp [@0x1b](http://twitter.com/0x1b) @statonjr
 
 ---
 
@@ -41,6 +41,6 @@ Template:
 
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @smahood @hby
+* **Interest:** @smahood @hby @statonjr
 
 ---
