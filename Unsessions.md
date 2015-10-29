@@ -22,7 +22,7 @@ Template:
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood
 
 ---
 
@@ -41,6 +41,6 @@ Template:
 
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** 
+* **Interest:** @smahood
 
 ---
