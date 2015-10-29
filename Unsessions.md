@@ -32,7 +32,7 @@ Template:
 * **Hosted by:** [@rkneufeld](http://twitter.com/rkneufeld)
 * **Description:** Learn how to analyze and design simulation tests for legacy systems.
 * **Interest:** 
- * @_calebp
+ * @_calebp @0x1b
 
 ---
 
