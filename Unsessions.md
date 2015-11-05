@@ -16,7 +16,7 @@ Template:
 
 ---
 
-<a name="anchor"/>
+<a name="omnext"/>
 ## Intro to Om Next
 
 * **Hosted by:** @swannodette
@@ -32,8 +32,6 @@ Template:
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
 * **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel
-
----
 
 ---
 
