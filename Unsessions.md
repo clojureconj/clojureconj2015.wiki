@@ -34,3 +34,12 @@ Template:
 * **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel
 
 ---
+
+---
+
+<a name="diversity"/>
+## Increasing Diversity in the Clojure Community
+
+* **Hosted by:** Alex Miller, Lynn Grogan, and friends!
+* **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your ideas!
+* **Interest:** 
