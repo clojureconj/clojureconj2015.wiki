@@ -31,7 +31,7 @@ Template:
 
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel @roanosullivan
+* **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel @roanosullivan @maria__geller
 
 ---
 
@@ -40,4 +40,4 @@ Template:
 
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
-* **Interest:** @swannodette @jearvon
+* **Interest:** @swannodette @jearvon @maria__geller
