@@ -41,3 +41,12 @@ Template:
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
 * **Interest:** @swannodette @jearvon @maria__geller @rubygeek
+
+---
+
+<a name="docs"/>
+## New clojure.org
+
+* **Hosted by:** Alex Miller
+* **Description:** As recently announced, clojure.org content is now open source and open for contributions. Come to learn more about the state of the clojure.org and discuss your ideas for updates or additions to the site.
+* **Interest:** 
