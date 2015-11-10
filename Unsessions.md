@@ -40,7 +40,7 @@ Template:
 
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
-* **Interest:** @swannodette @jearvon @maria__geller @rubygeek
+* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo
 
 ---
 
