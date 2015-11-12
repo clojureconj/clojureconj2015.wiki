@@ -22,7 +22,7 @@ Template:
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock @simplysenna
 
 ---
 
@@ -40,7 +40,7 @@ Template:
 
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
-* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock
+* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock @simplysenna
 
 ---
 
