@@ -20,7 +20,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock @simplysenna
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock @simplysenna @abrooks
 
 ---
 
@@ -38,7 +38,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
-* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock @simplysenna @jgehtland
+* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock @simplysenna @jgehtland @abrooks
 
 ---
 
@@ -55,7 +55,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Shaun LeBron
 * **Description:** walking through how [Parinfer] works for anyone wanting to use or help implement more editor plugins for it
-* **Interest:** @bhagany @malnormalulo @hby
+* **Interest:** @bhagany @malnormalulo @hby @abrooks
 
 [Parinfer]:http://shaunlebron.github.io/parinfer/
 
