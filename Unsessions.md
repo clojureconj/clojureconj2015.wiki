@@ -2,17 +2,15 @@ This wiki page is for suggestions for Clojure/conj 2015 "Unsessions". Unsessions
 
 * When: Monday November 16th, 7-10 pm (1 hour slots)
 * Where: Sheraton Society Hill
-* Equipment: A projector and screen will be available in all rooms
+* Equipment: see headers below
 
-Template:
+Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
----
-<a name="anchor"/>
-## Unsession Title
-
-* **Hosted by:** 
-* **Description:** 
-* **Interest:** 
+| Time | Ballroom AB (150, AV) | Ballroom DE (150, AV) | Ballroom C (60, no AV) | Reynolds (50, rounds, no AV) |
+|--:|:--:|:--:|:--:|:--:|
+|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | OPEN | OPEN |
+|8:00 pm| [Om Next](#omnext) | OPEN | OPEN | OPEN |
+|9:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | OPEN | OPEN |
 
 ---
 
