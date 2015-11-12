@@ -55,7 +55,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Shaun LeBron
 * **Description:** walking through how [Parinfer] works for anyone wanting to use or help implement more editor plugins for it
-* **Interest:** @bhagany @malnormalulo
+* **Interest:** @bhagany @malnormalulo @hby
 
 [Parinfer]:http://shaunlebron.github.io/parinfer/
 
