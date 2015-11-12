@@ -57,6 +57,6 @@ Template:
 
 * **Hosted by:** Shaun LeBron
 * **Description:** walking through how [Parinfer] works for anyone wanting to use or help implement more editor plugins for it
-* **Interest:** @bhagany
+* **Interest:** @bhagany @malnormalulo
 
 [Parinfer]:http://shaunlebron.github.io/parinfer/
