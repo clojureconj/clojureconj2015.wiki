@@ -50,3 +50,13 @@ Template:
 * **Hosted by:** Alex Miller
 * **Description:** As recently announced, clojure.org content is now open source and open for contributions. Come to learn more about the state of the clojure.org and discuss your ideas for updates or additions to the site.
 * **Interest:** 
+
+---
+<a name="parinfer"/>
+## Parinfer - simpler Lisp editing
+
+* **Hosted by:** Shaun LeBron
+* **Description:** walking through how [Parinfer] works for anyone wanting to use or help implement more editor plugins for it
+* **Interest:** 
+
+[Parinfer]:http://shaunlebron.github.io/parinfer/
