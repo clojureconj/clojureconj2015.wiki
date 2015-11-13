@@ -65,7 +65,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Marshall Bockrath-Vandegrift
 * **Description:** Open discussion about using Clojure with Hadoop ecosystem technologies, especially MapReduce and Spark.  Demo and set-up walk-through for Parkour with a cluster-connected REPL, plus whatever other relevant technologies knowledgeable people are interested in showing off / helping with.
-* **Interest:** 
+* **Interest:** @malnormalulo
 
 [Parinfer]:http://shaunlebron.github.io/parinfer/
 
