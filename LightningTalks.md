@@ -15,3 +15,9 @@ Template:
 * **Interest:** 
 
 ---
+<a name="clojars"/>
+## The present and future of clojars.org
+
+* **Hosted by:** @tcrawley
+* **Description:** Where Clojars stands now, and how *you* can help.
+* **Interest:** 
