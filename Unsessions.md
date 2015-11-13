@@ -69,3 +69,11 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 [Parinfer]:http://shaunlebron.github.io/parinfer/
 
+---
+
+<a name="games"/>
+## Games!
+
+* **Hosted by:** Rich Hickey
+* **Description:** I'll be bringing a collection of light games. Please join us for some fun.
+* **Interest:** 
