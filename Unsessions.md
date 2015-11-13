@@ -8,9 +8,9 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 | Time | Ballroom AB (150, AV) | Ballroom DE (150, AV) | Ballroom C (60, no AV) | Reynolds (50, rounds, no AV) |
 |--:|:--:|:--:|:--:|:--:|
-|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | OPEN | OPEN |
-|8:00 pm| [Om Next](#omnext) | [Clojure on Hadoop](#hadoop) | OPEN | OPEN |
-|9:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | OPEN | OPEN |
+|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | OPEN | TBA |
+|8:00 pm| [Om Next](#omnext) | [Clojure on Hadoop](#hadoop) | OPEN | TBA |
+|9:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | OPEN | TBA |
 
 ---
 
