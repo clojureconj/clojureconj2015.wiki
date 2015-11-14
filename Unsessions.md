@@ -20,7 +20,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 * **Hosted by:** @swannodette
 * **Description:** rationale and high level design overview of Om Next.
 * **Interest:** 
-  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock @simplysenna @abrooks @ragge
+  * @bostonou @bhagany @chadj @_calebp @hby @cascada-io @maria__geller @maravillas @jeff_friesen @colinfleming @ppold @smahood @snootymonkey @mel_tar @statonjr @retnuh @jcsims @kurtrmueller @bemiguel @rkneufeld @jearvon @roanosullivan @ifwillig @quoll @tony.kay @jdslavin @gabehollombe @jonsmock @simplysenna @abrooks @ragge @emidln
 
 ---
 
