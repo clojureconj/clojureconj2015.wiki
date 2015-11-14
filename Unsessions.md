@@ -6,11 +6,11 @@ This wiki page is for suggestions for Clojure/conj 2015 "Unsessions". Unsessions
 
 Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
-| Time | Ballroom AB (150, AV) | Ballroom DE (150, AV) | Ballroom C (60, no AV) | Reynolds (50, rounds, no AV) |
-|--:|:--:|:--:|:--:|:--:|
-|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | OPEN | [Games!](#games) |
-|8:00 pm| [Om Next](#omnext) | [Clojure on Hadoop](#hadoop) | OPEN | [Games!](#games) |
-|9:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | OPEN | [Games!](#games) |
+| Time | Ballroom AB (150, AV) | Ballroom DE (150, AV) | Reynolds (50, rounds, no AV) |
+|--:|:--:|:--:|:--:|
+|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | [Games!](#games) |
+|8:00 pm| [Om Next](#omnext) | [Clojure on Hadoop](#hadoop) | [Games!](#games) |
+|9:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | [Games!](#games) |
 
 ---
 
