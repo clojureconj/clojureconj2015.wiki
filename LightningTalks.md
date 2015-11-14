@@ -4,20 +4,4 @@ This wiki page is for lightning talk proposals for Clojure/conj 2015. Lightning 
 * Where: Sheraton Society Hill (during the conference)
 * Equipment: A projector and screen and mic will be available
 
-Template:
-
----
-<a name="anchor"/>
-## Lightning talk title
-
-* **Hosted by:** 
-* **Description (optional):** 
-* **Interest:** 
-
----
-<a name="clojars"/>
-## The present and future of clojars.org
-
-* **Hosted by:** @tcrawley
-* **Description:** Where Clojars stands now, and how *you* can help.
-* **Interest:** 
+Rather than collect further ideas here, please email events@cognitect.com or talk to someone at the registration desk during the conference! We will take talks until we're full.
