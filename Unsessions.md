@@ -71,6 +71,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 --- 
 
 <a name="urm"/>
+## Unlimited Register Machines, Universality and Gödelization
 
 * **Hosted by:** Tom Hall
 * **Description:** For the last week or so on a Clojure DSL / Interpreter for URMs, the goal (as of a few days ago) is to write a small book that draws the straightest line possible towards universality and a proof of the undecidability of the halting problem. 
