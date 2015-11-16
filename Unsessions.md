@@ -66,4 +66,4 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Rich Hickey
 * **Description:** I'll be bringing a collection of light games ([Codenames](http://arstechnica.com/the-multiverse/2015/11/ars-cardboard-codenames-the-secret-agent-party-game-youve-been-seeking/) and more). Please join us for some unwinding and fun.
-* **Interest:** 
+* **Interest:** @tony.kay @jdslavin
