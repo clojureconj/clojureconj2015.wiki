@@ -19,7 +19,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel @roanosullivan @maria__geller @mel_tar
+* **Interest:** @smahood @hby @statonjr @bostonou @jcsims @hyPiRon @bemiguel @roanosullivan @maria__geller @mel_tar @brentvukmer
 
 ---
 
