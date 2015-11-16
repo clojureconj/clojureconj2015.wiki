@@ -10,7 +10,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 |--:|:--:|:--:|:--:|
 |7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | [Games!](#games) |
 |8:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | [Games!](#games) |
-|9:00 pm| [Clojure on Hadoop](#hadoop) | OPEN | [Games!](#games) |
+|9:00 pm| [Clojure on Hadoop](#hadoop) | [Unlimited Register Machines](#urm) | [Games!](#games) |
 
 ---
 
