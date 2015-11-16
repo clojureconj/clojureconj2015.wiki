@@ -28,7 +28,7 @@ Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
 * **Hosted by:** Alex Miller, Lynn Grogan, and friends!
 * **Description:** An open discussion about increasing the diversity of the Clojure community and at Clojure conferences. Bring your experiences and ideas!
-* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock @simplysenna @jgehtland @abrooks @emidln
+* **Interest:** @swannodette @jearvon @maria__geller @rubygeek @malnormalulo @ifwillig @quoll @gabehollombe @jonsmock @simplysenna @jgehtland @abrooks @emidln @tony.kay
 
 ---
 
