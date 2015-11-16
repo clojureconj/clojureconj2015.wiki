@@ -89,6 +89,6 @@ by simulating the simplest possible register machine and building up
 complex algorithms you can understand what it means to compute and how
 a computer works.
 
-In the talk I treat math(s) and 'programming' as equal citizens in terms of explaining the idea and end with a succinct (if somewhat problematic) concrete implementation of a Universal URM (via a neat way of Gödelizing programs (ie turning into numbers))
+In the talk I treat math(s) and 'programming' as equal citizens in terms of explaining the idea and end with a succinct (if somewhat problematic) concrete implementation of a Universal URM (via a neat way of Gödelizing programs (ie turning them into numbers))
 
 
