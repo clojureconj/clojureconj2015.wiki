@@ -6,12 +6,11 @@ This wiki page is for suggestions for Clojure/conj 2015 "Unsessions". Unsessions
 
 Schedule (PLEASE DO NOT CHANGE - email events@cognitect.com for updates):
 
-| Time | Ballroom AB (150, AV) | Ballroom DE (150, AV) | Reynolds (50, rounds, no AV) |
-|--:|:--:|:--:|:--:|
-|7:00 pm| [Parinfer](#parinfer) | [New clojure.org](#docs) | [Games!](#games) |
-|8:00 pm| [Cursive](#cursive) | [Increasing Diversity in the Clojure Community](#diversity) | [Games!](#games) |
-|9:00 pm| [Clojure on Hadoop](#hadoop) | [Unlimited Register Machines](#urm) | [Games!](#games) |
-
+| Time | Room 1 (AV) | Room 2 (AV) | Room 3 (AV) | Room 4 (no AV) |
+|--:|:--:|:--:|:--:|:--:|
+|7:30 pm| [Altruism Engineering](#altruism-engineering) | [Cursive](#cursive) | [Embedded Clojure and Lisps](#embedded) | [Cryptography & Security](#cryptography) |
+|8:30 pm| [Software eng support for scientists](#softwareengineeringsupportforscientists) | [Use GraphQL for your API with graphql-clj](#graphql-clj) | [zprint](#zprint) | [Writing bots for Zetawar](#zetawar) |
+|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [The Tech of ClojureBridge](#clojurebridge) | OPEN |
 ---
 
 <a name="cursive"/>
